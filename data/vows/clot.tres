@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Vow" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/vow.gd" id="1_vow"]
+
+[resource]
+script = ExtResource("1_vow")
+id = &"clot"
+patron = 2
+title = "Iron Verdict"
+description = "Slashes add a Bleed stack and gain {n}% critical chance per stack already present."
+values = PackedInt32Array(8, 11, 14)
+trigger = &"attack"

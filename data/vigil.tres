@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="WeaponKit" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/weapon_kit.gd" id="1_kit"]
+
+[resource]
+script = ExtResource("1_kit")
+title = "Vigil Greatsword"
+model = "vigil"
+hits = PackedInt32Array(24, 29, 46)
+times = PackedFloat32Array(0.319, 0.354, 0.465)
+reach = 2.63
+half_sweep = 1.32
+step = 0.407
+dash_damage = 42
+sound = &"sword"

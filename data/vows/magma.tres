@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Vow" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/vow.gd" id="1_vow"]
+
+[resource]
+script = ExtResource("1_vow")
+id = &"magma"
+patron = 0
+title = "Molten Reliquary"
+description = "Each Relic hit erupts for {n} damage and ignites nearby enemies."
+values = PackedInt32Array(18, 26, 37)
+trigger = &"cast"

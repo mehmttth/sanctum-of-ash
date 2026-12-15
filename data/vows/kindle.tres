@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Vow" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/vow.gd" id="1_vow"]
+
+[resource]
+script = ExtResource("1_vow")
+id = &"kindle"
+patron = 0
+title = "Kindled Steel"
+description = "Slashes inflict Scorch for 3s. Flames deal {n} damage every half second."
+values = PackedInt32Array(3, 5, 7)
+trigger = &"attack"

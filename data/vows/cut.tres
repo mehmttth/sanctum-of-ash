@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Vow" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/vow.gd" id="1_vow"]
+
+[resource]
+script = ExtResource("1_vow")
+id = &"cut"
+patron = 2
+title = "Open Vein"
+description = "Slashes inflict Bleed for 3s. Each of up to five stacks deals {n} per half second."
+values = PackedInt32Array(2, 3, 4)
+trigger = &"attack"

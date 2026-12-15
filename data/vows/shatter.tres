@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Vow" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/vow.gd" id="1_vow"]
+
+[resource]
+script = ExtResource("1_vow")
+id = &"shatter"
+patron = 1
+title = "Broken Choir"
+description = "Relics Chill. Chilled kills deal {n} area damage and freeze nearby foes."
+values = PackedInt32Array(31, 44, 62)
+trigger = &"kill"

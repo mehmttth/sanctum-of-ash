@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Vow" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/vow.gd" id="1_vow"]
+
+[resource]
+script = ExtResource("1_vow")
+id = &"nova"
+patron = 1
+title = "Hush of Snow"
+description = "Dash sends out a freezing nova that deals {n} damage and stops foes briefly."
+values = PackedInt32Array(13, 21, 31)
+trigger = &"dash"

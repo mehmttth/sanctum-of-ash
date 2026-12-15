@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Vow" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/vow.gd" id="1_vow"]
+
+[resource]
+script = ExtResource("1_vow")
+id = &"pyre"
+patron = 0
+title = "Funeral Pyre"
+description = "Finishers ignite. Burning foes explode on death for {n} and spread Scorch."
+values = PackedInt32Array(28, 40, 55)
+trigger = &"kill"

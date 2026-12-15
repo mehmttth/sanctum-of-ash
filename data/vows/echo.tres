@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Vow" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/vow.gd" id="1_vow"]
+
+[resource]
+script = ExtResource("1_vow")
+id = &"echo"
+patron = 1
+title = "Vesper Bell"
+description = "Each Relic hit rings twice. A delayed echo deals {n} area damage and Chills."
+values = PackedInt32Array(22, 34, 48)
+trigger = &"cast"

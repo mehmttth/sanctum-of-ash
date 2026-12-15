@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Vow" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/vow.gd" id="1_vow"]
+
+[resource]
+script = ExtResource("1_vow")
+id = &"trail"
+patron = 0
+title = "Pilgrim’s Fire"
+description = "Dash leaves burning ground for 2s. Enemies crossing it take {n} damage per pulse."
+values = PackedInt32Array(7, 11, 15)
+trigger = &"dash"
